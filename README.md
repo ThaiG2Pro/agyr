@@ -4,6 +4,8 @@ By default, `/resume` inside Google Antigravity CLI (`agy`) lists **all** conver
 
 **`agyr`** is a fast, zero-runtime-dependency Rust CLI (plus optional Antigravity plugin) that lets you browse, search, and resume **only the conversations belonging to your current repository/directory**.
 
+![agyr demo](assets/demo.gif)
+
 ## Features
 
 - **Repo/directory scoped by default**: Only shows sessions for your current directory (and its subdirectories). When run in `$HOME`, defaults to exact match so it doesn't pull in every repo under `~/`.
