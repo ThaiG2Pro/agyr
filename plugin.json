@@ -1,0 +1,7 @@
+{
+  "name": "agyr",
+  "version": "0.1.0",
+  "description": "Repository-scoped conversation resume helper (/repo-resume) for Antigravity CLI",
+  "repository": "https://github.com/ThaiG2Pro/agyr",
+  "homepage": "https://github.com/ThaiG2Pro/agyr"
+}

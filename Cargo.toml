@@ -1,0 +1,34 @@
+[package]
+name = "agyr"
+version = "0.1.0"
+edition = "2021"
+description = "Resume Antigravity CLI (agy) conversations scoped to the current repository"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/ThaiG2Pro/agyr"
+homepage = "https://github.com/ThaiG2Pro/agyr"
+keywords = ["antigravity", "agy", "cli", "resume", "tui"]
+categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "agyr"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.28"
+dirs = "5.0"
+percent-encoding = "2.3"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[dev-dependencies]
+tempfile = "3.14"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+opt-level = "z"
